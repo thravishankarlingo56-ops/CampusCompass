@@ -40,7 +40,7 @@ const locations = [
         description: "Food and refreshments."
     },
     {
-        name: "Hostel",
+        name: "Hostel (P&T)",
         icon: "🏠",
         category: "Student Life",
         description: "Student accommodation."
