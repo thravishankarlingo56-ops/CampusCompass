@@ -5,13 +5,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>CampusCompass | IIIT Bhopal</title>
+<!-- Leaflet Map CSS -->
+<title>CampusCompass | IIIT Bhopal</title>
+
 <!-- Leaflet Map CSS -->
 <link
     rel="stylesheet"
     href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
 />
-    <link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -174,8 +177,48 @@
 
     </div>
 
-    <div id="routeResult" hidden></div>
-    <div id="campusMap"></div>
+   <div id="routeResult" hidden></div>
+   <div id="liveNavigationPanel" hidden>
+
+    <h3>Live Navigation</h3>
+
+    <div class="navigation-stats">
+
+        <div>
+            <small>Distance Remaining</small>
+            <h2 id="remainingDistance">-- km</h2>
+        </div>
+
+        <div>
+            <small>Estimated Time</small>
+            <h2 id="remainingTime">-- min</h2>
+        </div>
+
+    </div>
+
+    <p id="progressText">0% completed</p>
+
+    <div class="progress-track">
+        <div id="progressBar"></div>
+    </div>
+
+</div>
+
+<div class="live-location-controls">
+    <button id="startLiveLocation">
+        📍 Start Live Location
+    </button>
+
+    <button id="stopLiveLocation" disabled>
+        Stop Tracking
+    </button>
+</div>
+
+<p id="gpsStatus" role="status">
+    Live location is currently off.
+</p>
+
+<div id="campusMap"></div>
 
 </section>
         <div class="location-grid" id="locationGrid">
